@@ -1,0 +1,3 @@
+- [Scraper for UWaterloo's WaterlooWorks: ](https://github.com/bryanling1?tab=repositories)
+  - Example of prompting and waiting for user login
+  - Injects a banner to prompt the user that Scraping has started
